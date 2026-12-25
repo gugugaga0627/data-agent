@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行时产物（数据、日志、生成的图表）
+output/
+logs/
+uploads/
+
+# Streamlit 密钥（不要提交到公开仓库）
+.streamlit/secrets.toml
+
+# 系统
+.DS_Store
+Thumbs.db

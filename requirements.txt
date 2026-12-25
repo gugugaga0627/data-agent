@@ -1,0 +1,11 @@
+# Streamlit Community Cloud 部署依赖（部署时云端会自动 pip install）
+streamlit>=1.36
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.7
+openpyxl>=3.1
+xlrd>=2.0
+jieba>=0.42.1
+
+# 可选：词云（取消下面注释可启用「词云」命令，会略微增加安装体积与时间）
+# wordcloud>=1.9

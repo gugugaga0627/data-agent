@@ -1,0 +1,3 @@
+# Streamlit Community Cloud 的 apt 系统包（用于给 matplotlib 装中文字体）
+# 没有它，云端 Linux 缺中文字体，图表里的中文会显示成方块。
+fonts-noto-cjk
